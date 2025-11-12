@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Positivity</title>
+
+    <style>
+      body {
+        background-color: #d6eaf8;
+        font-family: "Poppins", Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+      }
+
+      h1 {
+        color: #5dade2;
+        font-size: 42px;
+        margin-top: 50px;
+        margin-bottom: 20px;
+      }
+
+      .main-image {
+        display: block;
+        margin: 20px auto;
+        width: 200px;
+        border-radius: 20px;
+      }
+
+      p {
+        color: #333;
+        font-size: 18px;
+        line-height: 1.6;
+        max-width: 700px;
+        margin: 0 auto 40px auto;
+        padding: 0 20px;
+      }
+
+      #compliment-box {
+        font-size: 22px;
+        color: #333;
+        background-color: #ffffffaa;
+        border-radius: 15px;
+        padding: 20px;
+        margin: 30px auto;
+        max-width: 400px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      button {
+        display: block;
+        margin: 20px auto 60px auto;
+        font-size: 20px;
+        color: white;
+        background-color: #5dade2;
+        border: none;
+        border-radius: 30px;
+        padding: 14px 30px;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+      }
+
+      button:hover {
+        background-color: #d6eaf8;
+        color: #5dade2;
+        border: 1px solid #5dade2;
+      }
+
+      footer {
+        text-align: center;
+        font-size: 14px;
+        color: #555;
+        padding: 20px 0 40px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Happy Vibes 🌞</h1>
+
+    <img
+      src="https://images.stockcake.com/public/1/1/6/116ca8cb-71cc-49f7-9a0e-4d67c880e1c8_large/smiling-sun-graphic-stockcake.jpg"
+      alt="Smiling sun"
+      class="main-image"
+    />
+
+    <p>
+      The <strong>Daily Positivity</strong> is a simple and uplifting website
+      designed to spread positivity. With just one click, users receive a
+      heartwarming compliment that can brighten their day. The site uses basic
+      <strong>HTML, CSS, and JavaScript</strong> to display cheerful messages
+      with friendly design. It’s a small but meaningful project that shows how
+      web technologies can be used to create something kind, personal, and
+      interactive. Whether someone needs motivation or a quick smile, this
+      little app happiness with every click. 🌼
+    </p>
+
+    <div id="compliment-box"></div>
+
+    <button>Give me a compliment</button>
+
+    <footer>💻 Coded with💙 by Muzhgan Rahimi</footer>
+
+    <script>
+      function giveCompliment() {
+        let firstName = prompt("What is your first name? ");
+        let mood = prompt("How are you feeling today? (happy, tired, sad)");
+        mood = mood.toLowerCase().trim();
+
+        let complimentBox = document.querySelector("#compliment-box");
+        if (mood === "happy") {
+          complimentBox.innerHTML =
+            firstName + ", you're glowing today! Keep shining 🌞";
+        } else if (mood === "tired") {
+          complimentBox.innerHTML =
+            firstName + ", you’ve done so much — it’s okay to rest 💤";
+        } else if (mood === "sad") {
+          complimentBox.innerHTML =
+            firstName + ", you matter more than you think 💙";
+        } else {
+          complimentBox.innerHTML =
+            firstName + ", you’re doing your best, and that’s enough 🌸";
+        }
+      }
+
+      let button = document.querySelector("button");
+      button.addEventListener("click", giveCompliment);
+    </script>
+  </body>
+</html>
